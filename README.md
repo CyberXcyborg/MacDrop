@@ -68,6 +68,10 @@ gradle :app:assembleRelease
 The APK is written to `app/build/outputs/apk/release/`. `gw` is the author's shortcut and needs a local `.toolchain` folder.
 How it works: see [PLAN.md](PLAN.md).
 
+## Support
+
+MacDrop is free. If it helps you, you can [buy me a coffee](https://buymeacoffee.com/cyberxcyborg).
+
 ## License
 
 [MIT](LICENSE)
