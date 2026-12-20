@@ -18,7 +18,7 @@ body { margin:0; background:var(--bg); color:var(--ink); font:1.0625rem/1.6 syst
 .wrap { max-width:62rem; margin:auto; padding:0 1.5rem; }
 a { color:var(--blue); text-underline-offset:.2em; }
 :focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:4px; }
-header .wrap { display:flex; align-items:center; gap:.7rem; padding-block:1.25rem; }
+header .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:.5rem .75rem; padding-block:1.25rem; }
 header img { width:2rem; height:2rem; }
 header b { margin-right:auto; }
 h1,h2,h3 { line-height:1.15; text-wrap:balance; margin:0; }
@@ -58,7 +58,7 @@ footer { border-top:1px solid var(--line); padding-block:2rem; color:var(--dim);
 </style>
 </head>
 <body>
-<header><div class="wrap"><img src="icon.svg" alt=""><b>MacDrop</b><a href="https://github.com/CyberXcyborg/MacDrop">Source on GitHub</a></div></header>
+<header><div class="wrap"><img src="icon.svg" alt=""><b>MacDrop</b><a href="https://buymeacoffee.com/cyberxcyborg">Buy me a coffee</a><a href="https://github.com/CyberXcyborg/MacDrop">GitHub</a></div></header>
 <main>
 <div class="wrap hero">
   <h1>AirDrop between Android and Mac</h1>
@@ -119,6 +119,12 @@ footer { border-top:1px solid var(--line); padding-block:2rem; color:var(--dim);
   </ul>
   <p>To remove the relay from the Mac, run this in the project folder:</p>
   <pre tabindex="0" style="max-width:26rem"><code>python3 relay/relay.py uninstall</code></pre>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Support MacDrop</h2>
+  <p>MacDrop is free. If it helps you, you can buy me a coffee.</p>
+  <div class="go"><a class="btn" href="https://buymeacoffee.com/cyberxcyborg">Buy me a coffee</a></div>
 </div></section>
 </main>
 <footer><div class="wrap">Unofficial: not made by or connected to Apple. <a href="https://github.com/CyberXcyborg/MacDrop/blob/main/LICENSE">MIT license</a>. <a href="https://github.com/CyberXcyborg/MacDrop/issues">Report a problem</a>.</div></footer>
