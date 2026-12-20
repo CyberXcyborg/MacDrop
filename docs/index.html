@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MacDrop: AirDrop between Android and Mac</title>
+<meta name="description" content="Send files between an Android phone and a Mac with the Mac's own AirDrop. Free, open source and unofficial.">
+<meta property="og:title" content="MacDrop">
+<meta property="og:description" content="Send files between an Android phone and a Mac with the Mac's own AirDrop.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+:root { --bg:#fff; --soft:#eef4fc; --ink:#0d1b2e; --dim:#4c5c72; --line:#cfdbea; --blue:#0f64d2; --on:#fff; }
+@media (prefers-color-scheme:dark) { :root { --bg:#0b1420; --soft:#13202f; --ink:#eaf1fa; --dim:#a3b3c7; --line:#2a3b50; --blue:#7db4ff; --on:#071425; } }
+* { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+body { margin:0; background:var(--bg); color:var(--ink); font:1.0625rem/1.6 system-ui,sans-serif; }
+.wrap { max-width:62rem; margin:auto; padding:0 1.5rem; }
+a { color:var(--blue); text-underline-offset:.2em; }
+:focus-visible { outline:3px solid var(--blue); outline-offset:3px; border-radius:4px; }
+header .wrap { display:flex; align-items:center; gap:.7rem; padding-block:1.25rem; }
+header img { width:2rem; height:2rem; }
+header b { margin-right:auto; }
+h1,h2,h3 { line-height:1.15; text-wrap:balance; margin:0; }
+h1 { font-size:clamp(2.4rem,7vw,4.25rem); letter-spacing:-.03em; max-width:13ch; }
+h2 { font-size:clamp(1.6rem,4vw,2.1rem); letter-spacing:-.02em; }
+h3 { font-size:1.15rem; }
+p { margin:.6rem 0 0; max-width:62ch; }
+.dim { color:var(--dim); }
+.hero { padding-block:clamp(2.5rem,8vw,5rem) 3rem; }
+.hero > p { font-size:1.2rem; max-width:46ch; margin-top:1.25rem; }
+.go { display:flex; flex-wrap:wrap; align-items:center; gap:1rem 1.5rem; margin-top:2rem; }
+.btn { background:var(--blue); color:var(--on); font-weight:600; text-decoration:none; padding:.8rem 1.4rem; border-radius:.7rem; }
+.btn:hover { text-decoration:underline; }
+.path { display:grid; grid-template-columns:auto 1fr auto 1fr auto; align-items:center; margin:3.5rem 0 0; }
+.path svg { display:block; height:8rem; width:auto; fill:none; stroke:var(--ink); stroke-width:2; }
+.path .relay { height:3.5rem; }
+.path .hop { text-align:center; font-size:.9rem; color:var(--dim); padding:0 .75rem; }
+.path .hop::after { content:""; display:block; height:2px; margin-top:.5rem; margin-bottom:2rem;
+  background:linear-gradient(90deg,var(--blue) 60%,transparent 0) 0/14px 2px; animation:flow 1s linear infinite; }
+@keyframes flow { to { background-position-x:14px; } }
+@media (prefers-reduced-motion:reduce) { .path .hop::after { animation:none; } }
+section { padding-block:clamp(2.5rem,6vw,4rem); }
+.soft { background:var(--soft); }
+.two { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,20rem),1fr)); gap:2rem 4rem; margin-top:2rem; }
+.two > * { min-width:0; }
+ol,ul { margin:1rem 0 0; padding-left:1.3rem; }
+li { padding-left:.3rem; max-width:62ch; }
+li + li { margin-top:.8rem; }
+pre { margin:.6rem 0 0; padding:.7rem .9rem; background:var(--bg); border:1px solid var(--line); border-radius:.5rem; overflow-x:auto; }
+code { font:.92em ui-monospace,Menlo,monospace; }
+footer { border-top:1px solid var(--line); padding-block:2rem; color:var(--dim); font-size:.95rem; }
+@media (max-width:40rem) {
+  .path { grid-template-columns:1fr; justify-items:center; }
+  .path svg { height:6.5rem; } .path .relay { height:3rem; }
+  .path .hop { padding:.9rem 0; } .path .hop::after { display:none; }
+}
+</style>
+</head>
+<body>
+<header><div class="wrap"><img src="icon.svg" alt=""><b>MacDrop</b><a href="https://github.com/CyberXcyborg/MacDrop">Source on GitHub</a></div></header>
+<main>
+<div class="wrap hero">
+  <h1>AirDrop between Android and Mac</h1>
+  <p>Share files both ways using the AirDrop already on your Mac. Free and open source.</p>
+  <div class="go">
+    <a class="btn" href="https://github.com/CyberXcyborg/MacDrop/releases/latest/download/MacDrop.apk">Download for Android</a>
+    <a href="#setup">See the setup steps</a>
+  </div>
+  <p class="dim">APK, 2.3 MB. Needs Android 10 or newer, and a small script on the Mac.</p>
+  <figure class="path" role="group" aria-label="How a file travels: AirDrop on the Mac, the relay script, then your phone">
+    <svg viewBox="0 0 150 104" aria-hidden="true"><rect x="20" y="8" width="110" height="74" rx="7"/><path d="M4 90h142l-6 8H10z"/></svg>
+    <div class="hop">AirDrop</div>
+    <svg class="relay" viewBox="0 0 60 60" role="img" aria-label="Relay script"><rect x="3" y="3" width="54" height="54" rx="12"/><path d="M17 21l10 9-10 9M32 40h12"/></svg>
+    <div class="hop">Your Wi-Fi</div>
+    <svg viewBox="0 0 60 104" aria-hidden="true"><rect x="5" y="3" width="50" height="98" rx="9"/><path d="M25 12h10"/></svg>
+  </figure>
+  <p class="dim">macOS allows AirDrop only over Apple's private Wi-Fi link, which Android apps cannot use. The relay, the script in the middle, passes files on to your phone. It has no window.</p>
+</div>
+
+<section class="soft"><div class="wrap">
+  <h2>Sending a file</h2>
+  <div class="two">
+    <div><h3>Mac to phone</h3><p>Choose Share, then AirDrop, then your phone. Tap Accept on the phone. Files are saved in Downloads/AirDrop.</p></div>
+    <div><h3>Phone to Mac</h3><p>In any app, choose Share, then “Mac (AirDrop)”. Accept on the Mac. Bluetooth must be on for both, and AirDrop in Finder must be set to Everyone.</p></div>
+  </div>
+  <p class="dim" style="margin-top:2rem">Phone and Mac must be on the same Wi-Fi.</p>
+</div></section>
+
+<section id="setup"><div class="wrap">
+  <h2>Set it up once</h2>
+  <div class="two">
+    <div><h3>On the Mac</h3>
+      <ol>
+        <li>Install Apple's Command Line Tools, if you don't have them.<pre tabindex="0"><code>xcode-select --install</code></pre></li>
+        <li><a href="https://github.com/CyberXcyborg/MacDrop/archive/refs/heads/main.zip">Download the project</a> and unzip it.</li>
+        <li>Open Terminal, type <code>cd</code> and a space, drag the unzipped folder into the window and press Enter.</li>
+        <li>Start the relay. It shows a pairing code, and starts again at every login.<pre tabindex="0"><code>python3 relay/relay.py install</code></pre></li>
+        <li>If macOS asks for access to the local network, allow it.</li>
+      </ol></div>
+    <div><h3>On the phone</h3>
+      <ol>
+        <li><a href="https://github.com/CyberXcyborg/MacDrop/releases/latest/download/MacDrop.apk">Download MacDrop.apk</a> and install it. Allow unknown sources if Android asks.</li>
+        <li>Open MacDrop and enter the pairing code.</li>
+        <li>Allow notifications, so you can accept files.</li>
+        <li>When you first send a file, also allow “Nearby devices”.</li>
+      </ol></div>
+  </div>
+</div></section>
+
+<section class="soft"><div class="wrap">
+  <h2>Before you install</h2>
+  <ul>
+    <li>Tested only on macOS 26.5.1 with a Galaxy S22 Ultra on Android 16.</li>
+    <li>It uses private Apple behaviour, so a macOS update can break it.</li>
+    <li>It works with one phone at a time.</li>
+    <li>The phone cannot send files of 8 GB or more.</li>
+    <li>Folders with ä, ö or ü in the name arrive empty from the Mac. Rename the folder first.</li>
+  </ul>
+  <p>To remove the relay from the Mac, run this in the project folder:</p>
+  <pre tabindex="0" style="max-width:26rem"><code>python3 relay/relay.py uninstall</code></pre>
+</div></section>
+</main>
+<footer><div class="wrap">Unofficial: not made by or connected to Apple. <a href="https://github.com/CyberXcyborg/MacDrop/blob/main/LICENSE">MIT license</a>. <a href="https://github.com/CyberXcyborg/MacDrop/issues">Report a problem</a>.</div></footer>
+</body>
+</html>
