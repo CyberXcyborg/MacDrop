@@ -1,0 +1,4 @@
+#!/bin/zsh
+# Gradle with the Java and cache that live in this folder.
+cd "${0:A:h}"; export JAVA_HOME=$PWD/.toolchain/jdk/Contents/Home GRADLE_USER_HOME=$PWD/.toolchain/gradle-home
+exec .toolchain/gradle-8.14.3/bin/gradle "$@"

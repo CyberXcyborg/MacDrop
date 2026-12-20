@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <bool name="light">false</bool>
+    <style name="Sheet" parent="@android:style/Theme.DeviceDefault.Dialog.Alert">
+        <item name="android:windowCloseOnTouchOutside">false</item>
+    </style>
+</resources>

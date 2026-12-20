@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="24dp">
+    <TextView android:id="@+id/what" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxLines="8" android:ellipsize="end"
+        android:textAppearance="@android:style/TextAppearance.DeviceDefault.Medium" />
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="24dp" android:orientation="horizontal">
+        <Button android:id="@+id/decline" style="?android:attr/borderlessButtonStyle" android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:minHeight="56dp" android:text="@string/decline" android:textAllCaps="false" />
+        <Button android:id="@+id/accept" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:minHeight="56dp"
+            android:backgroundTint="@color/blue" android:text="@string/accept" android:textAllCaps="false" android:textColor="@android:color/white" />
+    </LinearLayout>
+</LinearLayout>

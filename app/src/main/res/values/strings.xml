@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MacDrop</string>
+    <string name="send_label">Mac (AirDrop)</string>
+    <string name="status_unpaired">Not paired yet</string>
+    <string name="status_searching">Looking for your Mac…</string>
+    <string name="status_connected">Connected to %s</string>
+    <string name="status_port">Another app uses MacDrop\'s network port. Restart the phone.</string>
+    <string name="hint_unpaired">On the Mac, run the relay\'s “install” command. It shows a pairing code.</string>
+    <string name="hint_searching">Phone and Mac must be on the same Wi‑Fi, and the Mac must be awake.</string>
+    <string name="hint_connected">On the Mac, share a file with AirDrop and choose this phone. To send to the Mac, use Share in any app and choose “Mac (AirDrop)”.</string>
+    <string name="hint_notifications">Notifications are off, so you cannot accept files from the Mac. Tap here to turn them on.</string>
+    <string name="code_label">Pairing code</string>
+    <string name="code_bad">The code has 20 letters and digits. Check it and try again.</string>
+    <string name="pair">Pair</string>
+    <string name="unpair">Unpair</string>
+    <string name="unpair_question">Unpair this phone? You need the code from the Mac to pair it again.</string>
+    <string name="send_files">Send files to the Mac</string>
+    <string name="channel_link">Connection to the Mac</string>
+    <string name="channel_incoming">Incoming files</string>
+    <string name="ask_title">%s wants to share</string>
+    <string name="accept">Accept</string>
+    <string name="decline">Decline</string>
+    <string name="receiving">Receiving from %s</string>
+    <string name="received_one">Saved %s</string>
+    <string name="received_many">Saved %d files</string>
+    <string name="received_where">In Downloads/AirDrop. Tap to open.</string>
+    <string name="received_missing">The Mac left out %s. Folders with ä, ö or ü in the name arrive empty; rename the folder and send it again.</string>
+    <string name="receive_failed">Receiving failed. Nothing was saved.</string>
+    <string name="link_received">Tap to open the link</string>
+    <string name="preparing">Preparing…</string>
+    <string name="waiting">Waiting for %s to accept…</string>
+    <string name="sending">Sending… %1$s of %2$s</string>
+    <string name="sent">Sent</string>
+    <string name="declined">Declined on the Mac</string>
+    <string name="send_failed">Could not send: %s</string>
+    <string name="nothing">There is nothing to send</string>
+    <string name="too_large">“%s” is larger than 8 GB. AirDrop for this phone cannot send it.</string>
+    <string name="unpaired_send">Open MacDrop and pair it with your Mac first</string>
+    <string name="waking">Waking up AirDrop on the Mac…</string>
+    <string name="bluetooth_off">Turn on Bluetooth. The Mac needs its signal to open AirDrop.</string>
+    <string name="bluetooth_denied">Allow “Nearby devices” for MacDrop in the phone\'s settings. The Mac needs the Bluetooth signal to open AirDrop.</string>
+    <string name="cancel">Cancel</string>
+    <string name="close">Close</string>
+</resources>
